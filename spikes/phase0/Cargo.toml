@@ -1,0 +1,31 @@
+[package]
+name = "clashless-phase0"
+description = "Phase 0 feasibility checks for Clashless: Microsoft Graph, Google Calendar, Proton ICS and Teams links"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+publish = false
+
+[dependencies]
+clashless-core = { path = "../../crates/clashless-core" }
+anyhow = "1"
+base64 = "0.22"
+chrono.workspace = true
+chrono-tz.workspace = true
+clap = { version = "4.5", features = ["derive", "env"] }
+dirs = "6"
+dotenvy = "0.15"
+getrandom = "0.3"
+iana-time-zone = "0.1"
+keyring = "4"
+reqwest = { version = "0.13", features = ["blocking", "json", "form", "query"] }
+serde.workspace = true
+serde_json.workspace = true
+sha2 = "0.10"
+url = "2"
+webbrowser = "1"
+
+[lints]
+workspace = true
