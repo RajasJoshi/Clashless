@@ -1,0 +1,67 @@
+{
+  "@odata.context": "https://graph.microsoft.com/v1.0/$metadata#users('x')/calendarView",
+  "value": [
+    {
+      "subject": "Team sync",
+      "start": { "dateTime": "2027-01-11T04:00:00.0000000", "timeZone": "UTC" },
+      "end": { "dateTime": "2027-01-11T04:30:00.0000000", "timeZone": "UTC" },
+      "isAllDay": false, "isCancelled": false, "showAs": "busy",
+      "iCalUId": "040000008200E00074C5B7101A82E00800000000A1",
+      "type": "occurrence",
+      "isOnlineMeeting": true, "onlineMeetingProvider": "teamsForBusiness",
+      "onlineMeeting": { "joinUrl": "https://teams.microsoft.com/l/meetup-join/19%3ameeting_AAA%40thread.v2/0?context=%7b%7d" },
+      "onlineMeetingUrl": null,
+      "location": { "displayName": "Microsoft Teams Meeting" },
+      "body": { "contentType": "text", "content": "Agenda: weekly sync" },
+      "responseStatus": { "response": "accepted" }
+    },
+    {
+      "subject": "Call with supplier",
+      "start": { "dateTime": "2027-01-12T09:00:00.0000000", "timeZone": "UTC" },
+      "end": { "dateTime": "2027-01-12T10:00:00.0000000", "timeZone": "UTC" },
+      "isAllDay": false, "isCancelled": false, "showAs": "tentative",
+      "iCalUId": "040000008200E00074C5B7101A82E00800000000B2",
+      "type": "singleInstance",
+      "isOnlineMeeting": false, "onlineMeetingProvider": "unknown",
+      "onlineMeeting": null,
+      "location": { "displayName": "" },
+      "body": { "contentType": "text", "content": "Microsoft Teams meeting\nJoin on your computer: https://teams.microsoft.com/l/meetup-join/19%3ameeting_BBB%40thread.v2/0?context=%7b%7d\nMeeting ID: 123" },
+      "responseStatus": { "response": "tentativelyAccepted" }
+    },
+    {
+      "subject": "Company holiday",
+      "start": { "dateTime": "2027-01-15T00:00:00.0000000", "timeZone": "UTC" },
+      "end": { "dateTime": "2027-01-16T00:00:00.0000000", "timeZone": "UTC" },
+      "isAllDay": true, "isCancelled": false, "showAs": "free",
+      "iCalUId": "040000008200E00074C5B7101A82E00800000000C3",
+      "type": "singleInstance",
+      "isOnlineMeeting": false, "onlineMeetingProvider": "unknown",
+      "body": { "contentType": "text", "content": "" }
+    },
+    {
+      "subject": "Canceled: Design review",
+      "start": { "dateTime": "2027-01-18T06:00:00.0000000", "timeZone": "UTC" },
+      "end": { "dateTime": "2027-01-18T07:00:00.0000000", "timeZone": "UTC" },
+      "isAllDay": false, "isCancelled": true, "showAs": "free",
+      "iCalUId": "040000008200E00074C5B7101A82E00800000000D4",
+      "type": "singleInstance",
+      "isOnlineMeeting": true, "onlineMeetingProvider": "teamsForBusiness",
+      "onlineMeeting": { "joinUrl": "https://teams.microsoft.com/l/meetup-join/19%3ameeting_DDD%40thread.v2/0" }
+    },
+    {
+      "subject": "Town hall",
+      "start": { "dateTime": "2027-01-19T11:00:00.0000000", "timeZone": "UTC" },
+      "end": { "dateTime": "2027-01-19T12:00:00.0000000", "timeZone": "UTC" },
+      "isAllDay": false, "isCancelled": false, "showAs": "busy",
+      "iCalUId": "040000008200E00074C5B7101A82E00800000000E5",
+      "type": "singleInstance",
+      "isOnlineMeeting": true, "onlineMeetingProvider": "teamsForBusiness",
+      "onlineMeeting": { "joinUrl": null },
+      "body": { "contentType": "text", "content": "Link follows in a separate mail." }
+    },
+    {
+      "subject": "Broken entry",
+      "isAllDay": false, "isCancelled": false
+    }
+  ]
+}

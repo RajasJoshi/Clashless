@@ -1,0 +1,20 @@
+[package]
+name = "clashless-core"
+description = "Calendar model, ICS parsing and recurrence expansion for Clashless"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+publish = false
+
+[dependencies]
+chrono.workspace = true
+chrono-tz.workspace = true
+rrule.workspace = true
+regex.workspace = true
+serde.workspace = true
+thiserror.workspace = true
+
+[lints]
+workspace = true

@@ -1,0 +1,22 @@
+# Build output
+/target/
+
+# Your settings: client IDs and the Proton share link (which contains the key to your calendar)
+.env
+.env.*
+!.env.example
+
+# Proton lag logs from `proton-watch`
+/phase0-logs/
+
+# Calendar files you downloaded to test with. The test fixtures are made up and stay tracked.
+*.ics
+!crates/*/tests/fixtures/*.ics
+
+# Token files, if you ever copy one here by hand
+tokens.json
+
+# Editors
+.idea/
+.vscode/
+*.swp
